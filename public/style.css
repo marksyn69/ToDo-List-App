@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #edf3ef;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+.todo-box {
+    width: 720px;
+    max-width: 94%;
+    margin: 35px auto;
+    padding: 22px 26px 28px;
+    background: #f8fbf9;
+    border-radius: 8px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+}
+
+.top-part {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.top-part h1 {
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 34px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.small-mark {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 14px;
+    color: #777;
+}
+
+.add-line {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.add-line input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid #cfd8d3;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+}
+
+.add-line input:focus {
+    border-color: #7db98b;
+}
+
+.add-line button {
+    padding: 0 18px;
+    border: none;
+    border-radius: 4px;
+    background: #48a85b;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.add-line button:hover {
+    background: #3d984e;
+}
+
+.list-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.list-head p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.list-head label {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.tasks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 1px solid #e3e7e4;
+    padding: 10px;
+    margin-bottom: 7px;
+    border-radius: 5px;
+}
+
+.task-row:hover {
+    background: #fbfdfb;
+}
+
+.task-row input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 17px;
+    word-break: break-word;
+}
+
+.task-row.done .task-text {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.edit-input {
+    flex: 1;
+    padding: 7px 9px;
+    border: 1px solid #b7c8bd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.row-buttons {
+    display: flex;
+    gap: 7px;
+}
+
+.row-buttons button {
+    border: none;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #43b35b;
+}
+
+.delete-btn {
+    background: #d94d4d;
+}
+
+.save-btn {
+    background: #3977c9;
+}
+
+.cancel-btn {
+    background: #888;
+}
+
+.empty-text {
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .todo-box {
+        margin-top: 18px;
+        padding: 18px 14px 22px;
+    }
+
+    .top-part h1 {
+        font-size: 28px;
+    }
+
+    .add-line {
+        flex-direction: column;
+    }
+
+    .add-line button {
+        padding: 11px;
+    }
+
+    .task-row {
+        align-items: flex-start;
+    }
+
+    .row-buttons {
+        flex-direction: column;
+    }
+}

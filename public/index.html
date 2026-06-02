@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="todo-box">
+        <div class="top-part">
+            <h1>Todo list</h1>
+            <span class="small-mark">notes</span>
+        </div>
+
+        <form id="taskForm" class="add-line">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Що потрібно зробити?"
+                autocomplete="off"
+            >
+            <button type="submit">Додати</button>
+        </form>
+
+        <div class="list-head">
+            <p>Мої завдання</p>
+
+            <label>
+                <input type="checkbox" id="checkAll">
+                всі
+            </label>
+        </div>
+
+        <ul id="taskList" class="tasks">
+
+        </ul>
+
+        <p id="emptyText" class="empty-text">Поки що список порожній.</p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
